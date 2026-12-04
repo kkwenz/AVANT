@@ -1,0 +1,1513 @@
+<!DOCTYPE html>
+<!-- saved from url=(0052)http://editverse.s3-website-us-east-1.amazonaws.com/ -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+     
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <link rel="icon" href="data:image/svg+xml,
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'>
+<text y='.9em' font-size='90'>🎬</text></svg>">
+     <title>AVANT Project Page</title>
+     <link rel="preconnect" href="https://fonts.googleapis.com/">
+     <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin="">
+     <link href="./avant_files/css2" rel="stylesheet">
+     <style>
+         :root {
+             --background-color: #0a0a0a;
+             --text-color: #cccccc;
+             --heading-color: #ffffff;
+             --accent-color: #2563eb; /* Kept for potential future use, but not used for buttons now */
+             --container-width: 1100px;
+         }
+
+         body {
+             background-color: var(--background-color);
+             color: var(--text-color);
+             font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+             line-height: 1.7;
+             margin: 0;
+             padding: 0;
+             font-size: 16px;
+         }
+
+         .container {
+             max-width: var(--container-width);
+             margin: 0 auto;
+             padding: 20px;
+         }
+
+         header {
+             text-align: center;
+             padding: 30px 0 30px;
+         }
+
+         .venue-text {
+        text-align: center;
+        color: #cccccc;
+        font-size: 1.1rem;
+        font-weight: 600;
+        margin-top: -10px;
+        margin-bottom: 10px;
+        letter-spacing: 0.5px;
+        }
+
+         /* Rule for the header's h2 */
+         header h2 {
+             margin-bottom: 20px;
+             line-height: 1.2; /* MODIFIED: Reduced line spacing for the title */
+         }
+
+         h1 {
+             font-size: 3.5rem;
+             font-weight: 700;
+             color: var(--heading-color);
+             margin-bottom: 0.5em;
+             letter-spacing: -1.5px;
+         }
+
+         .authors {
+             display: flex;
+             justify-content: center;
+             flex-wrap: wrap;
+             gap: 0.5em;
+             font-size: 1.1rem;
+             margin: 15px 0;
+             color: #b0b0b0;
+             padding: 0 20px;
+         }
+         
+         .authors a {
+             color: var(--heading-color);
+             text-decoration: none;
+         }
+         
+         .authors a:hover {
+             text-decoration: underline;
+         }
+
+         .affiliations {
+             display: flex;
+             justify-content: center;
+             flex-wrap: wrap;
+             gap: 1.5em;
+             font-size: 1rem;
+             color: #888;
+             margin-top: -10px;
+         }
+
+         .links {
+             margin-top: 10px;
+             margin-bottom: -60px;
+             display: flex;
+             justify-content: center;
+             flex-wrap: wrap;
+             gap: 15px;
+         }
+
+         .links a {
+             background-color: #1a1a1a;
+             color: var(--heading-color);
+             text-decoration: none;
+             border: 1px solid #333;
+             padding: 12px 24px;
+             border-radius: 999px;
+             font-weight: 600;
+             transition: all 0.2s ease-in-out;
+             /* Added for icon alignment */
+             display: inline-flex;
+             align-items: center;
+         }
+
+         .links a:hover {
+             background-color: #555555;
+             border-color: #555555;
+             color: var(--heading-color);
+             transform: translateY(-2px);
+             box-shadow: 0 4px 20px rgba(180, 180, 180, 0.2);
+         }
+         
+         /* --- CSS RULE FOR CUSTOM ICONS --- */
+         .links a img {
+             height: 1.6em; /* MODIFIED: Increased icon size */
+             margin-right: 8px; 
+         }
+
+         section {
+             padding: 50px 0;
+         }
+         
+         h2 {
+             font-size: 2.5rem;
+             font-weight: 700;
+             text-align: center;
+             color: var(--heading-color);
+             margin-top: 30px;
+             margin-bottom: 30px;
+         }
+
+         h3 {
+             font-size: 1.5rem;
+             font-weight: 500;
+             text-align: center;
+             color: var(--heading-color);
+             margin-top: 20px;
+             margin-bottom: 20px;
+         }
+
+         h4 {
+             text-align: center;
+             color: var(--heading-color);
+             margin-top: 5px;
+             margin-bottom: 5px;
+         }
+
+         p, li {
+             font-size: 1.1rem;
+             max-width: 800px;
+             margin-left: auto;
+             margin-right: auto;
+             margin-bottom: 1em;
+             text-align: justify;
+         }
+
+         /* --- MODIFICATION START: Widen Methodology text --- */
+         #method p {
+             max-width: 1100px;
+         }
+         /* --- MODIFICATION END --- */
+
+         .teaser-video {
+             width: 100%;
+             margin: 0 auto 20px auto;
+             display: block;
+             border-radius: 12px;
+             box-shadow: 0 8px 30px rgba(0,0,0,0.7);
+         }
+         
+         .caption {
+             display: block;
+             text-align: center;
+             font-size: 1rem;
+             color: #888;
+             margin-top: 15px;
+         }
+
+         .gallery {
+             display: grid;
+             grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+             gap: 25px;
+         }
+
+         .gallery-item {
+             position: relative; /* This is required for positioning the tags */
+         }
+
+         .gallery-item video, .gallery-item img {
+             width: 100%;
+             border-radius: 8px;
+             display: block;
+         }
+         
+         /* --- START: Added styles for corner tags --- */
+         .gallery-item::before,
+         .gallery-item::after {
+             position: absolute;
+             background-color: rgba(30, 30, 30, 0.7); /* Semi-transparent gray */
+             backdrop-filter: blur(4px); /* Frosted glass effect */
+             color: #f0f0f0;
+             padding: 4px 10px;
+             border-radius: 6px;
+             font-size: 13px;
+             font-weight: 500;
+             z-index: 1;
+             pointer-events: none; /* So tags don't interfere with video controls */
+             opacity: 0; /* Hidden by default, for a fade-in effect */
+             transition: opacity 0.3s;
+         }
+
+         .gallery-item[data-tag-top]::before {
+             content: attr(data-tag-top); /* Get text from data attribute */
+             top: 10px;
+             left: 10px; /* Positioned to the top-left */
+             opacity: 1; /* Make visible if attribute exists */
+         }
+         
+         .gallery-item[data-tag-bottom]::after {
+             content: attr(data-tag-bottom); /* Get text from data attribute */
+             bottom: 10px;
+             right: 10px; /* Positioned to the bottom-right */
+             opacity: 1; /* Make visible if attribute exists */
+         }
+         /* --- END: Added styles for corner tags --- */
+
+         .gallery-item .prompt {
+             background-color: #181818;
+             padding: 12px;
+             border-radius: 6px;
+             margin-top: 12px;
+             font-size: 0.95rem;
+             border: 1px solid #2a2a2a;
+         }
+
+         .comparison-grid {
+             display: grid;
+             /* --- MODIFIED: Changed from '1fr 1fr' to '1fr 1fr 1fr' for a three-column layout --- */
+             grid-template-columns: 1fr 1fr 1fr;
+             gap: 20px;
+             align-items: start;
+         }
+
+         .comparison-grid h3 {
+             text-align: center;
+             color: #aaa;
+             font-weight: 400;
+             margin-bottom: 10px;
+         }
+
+         pre {
+             background-color: #161616;
+             color: #e0e0e0;
+             padding: 25px;
+             border-radius: 8px;
+             border: 1px solid #2a2a2a;
+             white-space: pre-wrap;
+             word-wrap: break-word;
+             font-family: 'SF Mono', 'Courier New', Courier, monospace;
+             max-width: 800px;
+             margin-left: auto;
+             margin-right: auto;
+         }
+
+         b, strong {
+             color: var(--heading-color);
+             font-weight: 600;
+         }
+         
+         /* --- START: Styles for Interactive Comparison Section --- */
+         #main-comparison-viewer {
+             max-width: 250px;
+             margin: 0 auto;
+         }
+
+         .comparison-slider {
+             position: relative;
+             overflow: hidden;
+             border-radius: 12px;
+             box-shadow: 0 8px 30px rgba(0,0,0,0.7);
+             line-height: 0;
+         }
+
+         .comparison-slider .video-container {
+             position: absolute;
+             top: 0;
+             left: 0;
+             width: 100%;
+             height: 100%;
+             overflow: hidden;
+         }
+
+         .comparison-slider .video-before {
+             position: relative;
+             z-index: 1;
+         }
+
+         .comparison-slider .video-after {
+             z-index: 2;
+             /* --- MODIFICATION 1 START --- */
+             width: 100%; /* Ensure the container is full width */
+             clip-path: polygon(0 0, 50% 0, 50% 100%, 0 100%); /* Clip to show the left 50% initially */
+             /* --- MODIFICATION 1 END --- */
+         }
+
+         /* The edited clips are the source stretched to 1344x768, so both sides use
+            object-fit: fill in the same 16:9 box to stay pixel-aligned at the divider. */
+         .comparison-slider {
+             cursor: ew-resize;
+             touch-action: pan-y;
+             user-select: none;
+         }
+
+         .comparison-slider video,
+         .sm-grid .comparison-slider video {
+             width: 100%;
+             height: auto;
+             aspect-ratio: 16 / 9;
+             object-fit: fill;
+             display: block;
+             border-radius: 0;
+         }
+         
+         #main-comparison-viewer .prompt {
+             background-color: #181818;
+             padding: 12px;
+             border-radius: 6px;
+             margin: 12px auto 0 auto;
+             font-size: 0.95rem;
+             border: 1px solid #2a2a2a;
+             max-width: 100%;
+             text-align: center;
+             display: none;
+         }
+
+         .slider-handle {
+             position: absolute;
+             top: 0;
+             left: 50%;
+             transform: translateX(-50%);
+             width: 4px;
+             height: 100%;
+             background-color: rgba(255, 255, 255, 0.8);
+             cursor: ew-resize;
+             z-index: 3;
+             display: flex;
+             align-items: center;
+             justify-content: center;
+         }
+
+         .slider-grabber {
+             width: 40px;
+             height: 40px;
+             background-color: rgba(255, 255, 255, 0.8);
+             border-radius: 50%;
+             border: 2px solid #0a0a0a;
+             position: relative;
+         }
+         
+         .slider-grabber::before,
+         .slider-grabber::after {
+             content: '';
+             position: absolute;
+             top: 50%;
+             width: 0;
+             height: 0;
+             border-style: solid;
+             transform: translateY(-50%);
+         }
+         .slider-grabber::before {
+             border-width: 6px 8px 6px 0;
+             border-color: transparent #0a0a0a transparent transparent;
+             left: 8px;
+         }
+         .slider-grabber::after {
+             border-width: 6px 0 6px 8px;
+             border-color: transparent transparent transparent #0a0a0a;
+             right: 8px;
+         }
+         
+         .slider-tag {
+             position: absolute;
+             top: 10px;
+             background-color: rgba(30, 30, 30, 0.7);
+             backdrop-filter: blur(4px);
+             color: #f0f0f0;
+             padding: 4px 10px;
+             border-radius: 6px;
+             font-size: 13px;
+             font-weight: 500;
+             z-index: 4;
+             pointer-events: none;
+             line-height: normal;
+         }
+
+         .video-before .slider-tag { right: 10px; }
+         .video-after .slider-tag { left: 10px; }
+
+         #thumbnail-gallery {
+             display: flex;
+             justify-content: center;
+             flex-wrap: wrap;
+             gap: 15px;
+             margin-top: 40px;
+         }
+
+         .thumbnail-item {
+             width: 80px;
+             border: 3px solid #333;
+             border-radius: 8px;
+             cursor: pointer;
+             overflow: hidden;
+             transition: all 0.2s ease-in-out;
+             opacity: 0.6;
+         }
+
+         .thumbnail-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover; /* 让图片填满并保持比例 */
+            display: block;
+        }
+
+         .thumbnail-item:hover {
+             border-color: #777;
+             transform: translateY(-3px);
+             opacity: 1;
+         }
+
+         .thumbnail-item.active {
+             border-color: var(--heading-color);
+             box-shadow: 0 0 15px rgba(255, 255, 255, 0.4);
+             opacity: 1;
+             transform: translateY(-3px);
+         }
+
+         .thumbnail-item video {
+             width: 100%;
+             height: 100%;
+             object-fit: cover;
+             display: block;
+         }
+         /* --- END: Styles for Interactive Comparison Section --- */
+
+        /* --- START: Styles for Quantitative Comparison Table --- */
+        .table-container {
+            max-width: 1100px;
+            margin: 40px auto;
+            overflow-x: auto; /* For responsiveness on small screens */
+        }
+        table.comparison-table {
+            width: 100%;
+            border-collapse: collapse;
+            color: var(--text-color);
+            font-size: 1rem;
+            text-align: center;
+            white-space: nowrap;
+        }
+        .comparison-table th, .comparison-table td {
+            padding: 12px 15px;
+            border-top: 1px solid #2a2a2a;
+            border-bottom: 1px solid #2a2a2a;
+        }
+        .comparison-table thead {
+            background-color: #1a1a1a;
+            border-bottom: 2px solid #444;
+        }
+        .comparison-table th {
+            color: var(--heading-color);
+            font-weight: 600;
+        }
+        .comparison-table tbody tr:nth-child(even) {
+            background-color: #101010;
+        }
+        .comparison-table tr.section-header td {
+            background-color: #202020;
+            font-weight: 600;
+            text-align: center;
+            color: var(--heading-color);
+            padding: 10px;
+            border-top: 2px solid #444;
+            border-bottom: 1px solid #333;
+        }
+        .comparison-table .grayed-out {
+            color: #888;
+        }
+        .comparison-table .grayed-out strong {
+            color: #999;
+        }
+        .table-caption {
+            max-width: 900px;
+            margin: 20px auto 0 auto;
+            text-align: justify;
+            font-size: 1rem;
+            color: #aaa;
+            line-height: 1.6;
+        }
+        /* --- END: Styles for Quantitative Comparison Table --- */
+
+        /* --- MODIFICATION START: Styles for Side-by-Side CTA and User Study --- */
+        .dual-cta-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+            max-width: 1000px;
+            margin: 60px auto;
+            align-items: stretch;
+        }
+
+        #comparison-cta {
+            margin: 0;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        #comparison-cta, #user-study-container {
+            background: #1c1c1c;
+            border: 1px solid #333;
+            border-radius: 12px;
+            transition: all 0.3s ease-in-out;
+        }
+        
+        #comparison-cta:hover, #user-study-container:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 40px rgba(90, 160, 255, 0.25);
+            border-color: #4a90e2;
+        }
+
+        #comparison-cta a {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-grow: 1;
+            padding: 25px 30px;
+            color: var(--heading-color);
+            font-size: 1.4rem;
+            font-weight: 600;
+            text-decoration: none;
+            letter-spacing: 0.5px;
+            transition: color 0.3s ease-in-out;
+            text-align: center;
+        }
+        #comparison-cta:hover a {
+            color: #fff;
+        }
+
+        #user-study-container {
+            padding: 20px 25px;
+            box-sizing: border-box;
+        }
+        #user-study-container h3 {
+            margin-top: 0;
+            margin-bottom: 18px;
+            font-size: 1.3rem;
+        }
+        
+        .user-study-chart-area {
+            display: flex;
+            align-items: stretch;
+            gap: 15px;
+        }
+
+        .y-axis-label {
+            writing-mode: vertical-rl;
+            transform: rotate(180deg);
+            text-align: center;
+            font-size: 0.9rem;
+            color: #aaa;
+        }
+
+        .chart-bars-container {
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+
+        .chart-row {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 0.9rem;
+        }
+
+        .chart-bar {
+            flex-grow: 1;
+            display: flex;
+            height: 24px;
+            border-radius: 4px;
+            overflow: hidden;
+            font-size: 0.8rem;
+            font-weight: 600;
+        }
+        .bar-segment {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #111;
+        }
+        .bar-segment.win  { background-color: #FFD7BA; } /* Green for Win */
+        .bar-segment.tie  { background-color: #eeeeee; } /* Orange for Tie */
+        .bar-segment.fail { background-color: #bababa; } /* Gray for Fail */
+
+        .method-label {
+            color: #ccc;
+            white-space: nowrap;
+            width: 110px; /* Allocate fixed space for labels */
+        }
+        
+        .chart-legend {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin-top: 15px;
+            font-size: 0.85rem;
+        }
+        .legend-item { display: flex; align-items: center; gap: 6px; }
+        .legend-color { width: 12px; height: 12px; border-radius: 3px; }
+
+        @media (max-width: 900px) {
+            .dual-cta-container {
+                grid-template-columns: 1fr;
+                gap: 20px;
+            }
+            #comparison-cta a { min-height: 100px; }
+        }
+        /* --- MODIFICATION END --- */
+        .comparison-group video {
+  width: 100%;
+  border-radius: 10px;
+}
+  /* 统一把左侧标成 Before，右侧标成 After */
+  .video-before .slider-tag {
+    left: 10px !important;
+    right: auto !important;
+  }
+  .video-after .slider-tag {
+    right: 10px !important;
+    left: auto !important;
+  }
+
+        /* --- START: Styles for Baseline Comparison --- */
+        .baseline-case {
+            margin-bottom: 50px;
+        }
+
+        .baseline-prompt {
+            background-color: #181818;
+            padding: 12px 20px;
+            border-radius: 6px;
+            margin-bottom: 20px;
+            font-size: 0.95rem;
+            border: 1px solid #2a2a2a;
+            text-align: center;
+        }
+
+        .baseline-grid {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 20px;
+        }
+
+        .baseline-grid .gallery-item video {
+            aspect-ratio: 16 / 9;
+            object-fit: cover;
+        }
+
+        .audio-toggle {
+            position: absolute;
+            right: 10px;
+            bottom: 10px;
+            z-index: 2;
+            width: 34px;
+            height: 34px;
+            padding: 0;
+            border: none;
+            border-radius: 50%;
+            background-color: rgba(30, 30, 30, 0.7);
+            backdrop-filter: blur(4px);
+            color: #f0f0f0;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: background-color 0.2s;
+        }
+
+        .audio-toggle:hover {
+            background-color: rgba(85, 85, 85, 0.9);
+        }
+
+        .audio-toggle svg {
+            width: 18px;
+            height: 18px;
+        }
+
+        .audio-toggle .icon-on,
+        .audio-pill .icon-on,
+        .audio-square .icon-on { display: none; }
+        .audio-toggle.on .icon-on,
+        .audio-pill.on .icon-on,
+        .audio-square.on .icon-on { display: block; }
+        .audio-toggle.on .icon-off,
+        .audio-pill.on .icon-off,
+        .audio-square.on .icon-off { display: none; }
+
+        @media (max-width: 900px) {
+            .baseline-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+        }
+
+        @media (max-width: 600px) {
+            .baseline-grid { grid-template-columns: 1fr; }
+        }
+        /* --- END: Styles for Baseline Comparison --- */
+
+        /* --- START: Styles for Single Modality Editing --- */
+        .sm-grid {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 25px;
+            margin-bottom: 40px;
+        }
+
+        .sm-cell {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .sm-prompt {
+            flex: 1; /* equal-height prompts keep the videos in a row aligned */
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background-color: #181818;
+            padding: 10px 12px;
+            border-radius: 6px;
+            margin-bottom: 10px;
+            font-size: 0.9rem;
+            line-height: 1.5;
+            border: 1px solid #2a2a2a;
+            text-align: center;
+        }
+
+        .sm-grid video {
+            aspect-ratio: 16 / 9;
+            object-fit: cover;
+        }
+
+        /* Before / After clips stacked top to bottom with no gap */
+        .sm-pair {
+            display: flex;
+            flex-direction: column;
+            border-radius: 8px;
+            overflow: hidden;
+        }
+
+        /* Overlap by 1px so fractional video heights never leave a hairline seam */
+        .sm-pair .gallery-item + .gallery-item {
+            margin-top: -1px;
+        }
+
+        .sm-pair .gallery-item video {
+            border-radius: 0;
+        }
+
+        .audio-pills {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            margin-top: 10px;
+        }
+
+        .audio-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            background-color: #1a1a1a;
+            color: var(--heading-color);
+            border: 1px solid #333;
+            border-radius: 999px;
+            padding: 6px 14px;
+            font: inherit;
+            font-size: 0.9rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.2s ease-in-out;
+        }
+
+        .audio-pill:hover {
+            background-color: #555555;
+            border-color: #555555;
+        }
+
+        .audio-pill.on {
+            background-color: #f0f0f0;
+            border-color: #f0f0f0;
+            color: #0a0a0a;
+        }
+
+        .audio-pill svg {
+            width: 16px;
+            height: 16px;
+        }
+
+        /* Source / Edited sound buttons under the interactive sliders, each half the video width */
+        .audio-squares {
+            display: flex;
+            gap: 8px;
+            margin-top: 10px;
+        }
+
+        .audio-square {
+            flex: 1 1 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 6px;
+            height: 36px;
+            padding: 0 10px;
+            background-color: #1a1a1a;
+            color: var(--heading-color);
+            border: 1px solid #333;
+            border-radius: 6px;
+            font: inherit;
+            font-size: 0.9rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.2s ease-in-out;
+        }
+
+        .audio-square:hover {
+            background-color: #555555;
+            border-color: #555555;
+        }
+
+        .audio-square.on {
+            background-color: #f0f0f0;
+            border-color: #f0f0f0;
+            color: #0a0a0a;
+        }
+
+        .audio-square svg {
+            width: 16px;
+            height: 16px;
+        }
+
+        @media (max-width: 900px) {
+            .sm-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+        }
+
+        @media (max-width: 600px) {
+            .sm-grid { grid-template-columns: 1fr; }
+        }
+        /* --- END: Styles for Single Modality Editing --- */
+     </style>
+ </head>
+ <body data-new-gr-c-s-check-loaded="14.1255.0" data-gr-ext-installed="">
+
+ <div class="container">
+
+     <header>
+         <h2>AVANT: Agentic Audio-Video Editing with Attention Control</h2>
+         <!-- <div class="venue-text"></div> -->
+         <div class="authors">
+             <span><a href="https://kkwenz.github.io/">Wen Zhang</a><sup>1</sup>,</span>
+             <span><a href="https://www.jiacongxu.net/">Jiacong Xu</a><sup>1</sup>,</span>
+             <span><a href="https://bugjudger.github.io/">Dingqiang Ye</a><sup>1</sup>,</span>
+             <span><a href="https://engineering.jhu.edu/faculty/vishal-patel/">Vishal M. Patel</a><sup>1</sup></span>
+         </div>
+         <div class="affiliations">
+             <span><sup>1</sup>Johns Hopkins University</span>
+         </div>
+         <div class="links">
+             <a href="https://arxiv.org/pdf/2510.01686"><img src="./avant_files/arxiv-logomark-small@2x.png" alt="Paper Icon">Paper</a>
+             <a href="https://github.com/XuJiacong/FreeViS/"><img src="./avant_files/github-mark-white.png" alt="Code Icon">Code (coming soon)</a>
+         </div>
+     </header>
+
+     <main>
+         <section class="teaser">
+             <video class="teaser-video" loop playsinline controls preload="auto">
+                 <source src="./videos/demo.mp4" type="video/mp4">
+             </video>
+             <span class="caption">
+                 <b>AVANT</b> turns instructions into precise, synchronized audio-video edits through training-free agentic planning and attention control.
+             </span>
+         </section>
+
+         <section id="gallery">
+             <h2>Joint Audio-Video Editing</h2>
+             <p style="text-align: center;">Speech Editing</p>
+             <div class="sm-grid">
+                 <div class="sm-cell sync-group">
+                     <div class="sm-prompt"><span><b>Prompt:</b> "Change her hair to auburn and her top to soft pink, while she says, 'I hear what you're saying, and I understand how you feel.'"</span></div>
+                     <div class="sm-pair">
+                         <div class="gallery-item" data-tag-top="Before">
+                             <video autoplay="" muted="" loop="" playsinline=""><source src="./videos/speech/00_source.mp4" type="video/mp4"></video>
+                         </div>
+                         <div class="gallery-item" data-tag-top="After">
+                             <video autoplay="" muted="" loop="" playsinline=""><source src="./videos/speech/00_AVANT.mp4" type="video/mp4"></video>
+                         </div>
+                     </div>
+                 </div>
+                 <div class="sm-cell sync-group">
+                     <div class="sm-prompt"><span><b>Prompt:</b> "Change the woman to a 35-year-old man with light stubble and a matching male voice."</span></div>
+                     <div class="sm-pair">
+                         <div class="gallery-item" data-tag-top="Before">
+                             <video autoplay="" muted="" loop="" playsinline=""><source src="./videos/speech/01_source.mp4" type="video/mp4"></video>
+                         </div>
+                         <div class="gallery-item" data-tag-top="After">
+                             <video autoplay="" muted="" loop="" playsinline=""><source src="./videos/speech/01_AVANT.mp4" type="video/mp4"></video>
+                         </div>
+                     </div>
+                 </div>
+                 <div class="sm-cell sync-group">
+                     <div class="sm-prompt"><span><b>Prompt:</b> "Replace the man with a bald 80-year-old man with a matching elderly voice."</span></div>
+                     <div class="sm-pair">
+                         <div class="gallery-item" data-tag-top="Before">
+                             <video autoplay="" muted="" loop="" playsinline=""><source src="./videos/speech/02_source.mp4" type="video/mp4"></video>
+                         </div>
+                         <div class="gallery-item" data-tag-top="After">
+                             <video autoplay="" muted="" loop="" playsinline=""><source src="./videos/speech/02_AVANT.mp4" type="video/mp4"></video>
+                         </div>
+                     </div>
+                 </div>
+                 <div class="sm-cell sync-group">
+                     <div class="sm-prompt"><span><b>Prompt:</b> "Dub his line into Mandarin Chinese: '我在这儿已经等了快一个小时了。'"</span></div>
+                     <div class="sm-pair">
+                         <div class="gallery-item" data-tag-top="Before">
+                             <video autoplay="" muted="" loop="" playsinline=""><source src="./videos/speech/03_source.mp4" type="video/mp4"></video>
+                         </div>
+                         <div class="gallery-item" data-tag-top="After">
+                             <video autoplay="" muted="" loop="" playsinline=""><source src="./videos/speech/03_AVANT.mp4" type="video/mp4"></video>
+                         </div>
+                     </div>
+                 </div>
+                 <div class="sm-cell sync-group">
+                     <div class="sm-prompt"><span><b>Prompt:</b> "Change the man to a woman in a striped suit jacket and bow tie, saying, 'I believe that with hard work and determination, we can achieve our goals. Let's make it happen.'"</span></div>
+                     <div class="sm-pair">
+                         <div class="gallery-item" data-tag-top="Before">
+                             <video autoplay="" muted="" loop="" playsinline=""><source src="./videos/speech/04_source.mp4" type="video/mp4"></video>
+                         </div>
+                         <div class="gallery-item" data-tag-top="After">
+                             <video autoplay="" muted="" loop="" playsinline=""><source src="./videos/speech/04_AVANT.mp4" type="video/mp4"></video>
+                         </div>
+                     </div>
+                 </div>
+                 <div class="sm-cell sync-group">
+                     <div class="sm-prompt"><span><b>Prompt:</b> "Change the spoken words to 'It all started when we realized the importance of listening first.'"</span></div>
+                     <div class="sm-pair">
+                         <div class="gallery-item" data-tag-top="Before">
+                             <video autoplay="" muted="" loop="" playsinline=""><source src="./videos/speech/05_source.mp4" type="video/mp4"></video>
+                         </div>
+                         <div class="gallery-item" data-tag-top="After">
+                             <video autoplay="" muted="" loop="" playsinline=""><source src="./videos/speech/05_AVANT.mp4" type="video/mp4"></video>
+                         </div>
+                     </div>
+                 </div>
+             </div>
+
+             <p style="text-align: center;">Sound Source Editing</p>
+             <div class="sm-grid">
+                 <div class="sm-cell sync-group">
+                     <div class="sm-prompt"><span><b>Prompt:</b> "Add a curly-haired man in a blue sweatshirt saying, 'Everyone's coming over at seven, so let's finish the lights.'"</span></div>
+                     <div class="sm-pair">
+                         <div class="gallery-item" data-tag-top="Before">
+                             <video autoplay="" muted="" loop="" playsinline=""><source src="./videos/sound_source/00_source.mp4" type="video/mp4"></video>
+                         </div>
+                         <div class="gallery-item" data-tag-top="After">
+                             <video autoplay="" muted="" loop="" playsinline=""><source src="./videos/sound_source/00_AVANT.mp4" type="video/mp4"></video>
+                         </div>
+                     </div>
+                 </div>
+                 <div class="sm-cell sync-group">
+                     <div class="sm-prompt"><span><b>Prompt:</b> "Remove the woman."</span></div>
+                     <div class="sm-pair">
+                         <div class="gallery-item" data-tag-top="Before">
+                             <video autoplay="" muted="" loop="" playsinline=""><source src="./videos/sound_source/01_source.mp4" type="video/mp4"></video>
+                         </div>
+                         <div class="gallery-item" data-tag-top="After">
+                             <video autoplay="" muted="" loop="" playsinline=""><source src="./videos/sound_source/01_AVANT.mp4" type="video/mp4"></video>
+                         </div>
+                     </div>
+                 </div>
+                 <div class="sm-cell sync-group">
+                     <div class="sm-prompt"><span><b>Prompt:</b> "Replace the golden cylinders with wooden blocks and the metallic clinking with wood knocking."</span></div>
+                     <div class="sm-pair">
+                         <div class="gallery-item" data-tag-top="Before">
+                             <video autoplay="" muted="" loop="" playsinline=""><source src="./videos/sound_source/02_source.mp4" type="video/mp4"></video>
+                         </div>
+                         <div class="gallery-item" data-tag-top="After">
+                             <video autoplay="" muted="" loop="" playsinline=""><source src="./videos/sound_source/02_AVANT.mp4" type="video/mp4"></video>
+                         </div>
+                     </div>
+                 </div>
+                 <div class="sm-cell sync-group">
+                     <div class="sm-prompt"><span><b>Prompt:</b> "Add a person in a gray top saying, 'Wait, did I already add salt to this or not?'"</span></div>
+                     <div class="sm-pair">
+                         <div class="gallery-item" data-tag-top="Before">
+                             <video autoplay="" muted="" loop="" playsinline=""><source src="./videos/sound_source/03_source.mp4" type="video/mp4"></video>
+                         </div>
+                         <div class="gallery-item" data-tag-top="After">
+                             <video autoplay="" muted="" loop="" playsinline=""><source src="./videos/sound_source/03_AVANT.mp4" type="video/mp4"></video>
+                         </div>
+                     </div>
+                 </div>
+                 <div class="sm-cell sync-group">
+                     <div class="sm-prompt"><span><b>Prompt:</b> "Remove the blonde woman in the yellow and red uniform."</span></div>
+                     <div class="sm-pair">
+                         <div class="gallery-item" data-tag-top="Before">
+                             <video autoplay="" muted="" loop="" playsinline=""><source src="./videos/sound_source/04_source.mp4" type="video/mp4"></video>
+                         </div>
+                         <div class="gallery-item" data-tag-top="After">
+                             <video autoplay="" muted="" loop="" playsinline=""><source src="./videos/sound_source/04_AVANT.mp4" type="video/mp4"></video>
+                         </div>
+                     </div>
+                 </div>
+                 <div class="sm-cell sync-group">
+                     <div class="sm-prompt"><span><b>Prompt:</b> "Replace the coffee beans with liquid coffee and their rattling with pouring sounds."</span></div>
+                     <div class="sm-pair">
+                         <div class="gallery-item" data-tag-top="Before">
+                             <video autoplay="" muted="" loop="" playsinline=""><source src="./videos/sound_source/05_source.mp4" type="video/mp4"></video>
+                         </div>
+                         <div class="gallery-item" data-tag-top="After">
+                             <video autoplay="" muted="" loop="" playsinline=""><source src="./videos/sound_source/05_AVANT.mp4" type="video/mp4"></video>
+                         </div>
+                     </div>
+                 </div>
+             </div>
+
+             <p style="text-align: center;">Motion &amp; Scene Editing</p>
+             <div class="sm-grid">
+                 <div class="sm-cell sync-group">
+                     <div class="sm-prompt"><span><b>Prompt:</b> "Make the character walk slowly instead of running, with slower, heavier footsteps."</span></div>
+                     <div class="sm-pair">
+                         <div class="gallery-item" data-tag-top="Before">
+                             <video autoplay="" muted="" loop="" playsinline=""><source src="./videos/motion_scene/00_source.mp4" type="video/mp4"></video>
+                         </div>
+                         <div class="gallery-item" data-tag-top="After">
+                             <video autoplay="" muted="" loop="" playsinline=""><source src="./videos/motion_scene/00_AVANT.mp4" type="video/mp4"></video>
+                         </div>
+                     </div>
+                 </div>
+                 <div class="sm-cell sync-group">
+                     <div class="sm-prompt"><span><b>Prompt:</b> "Move the performance to an outdoor amphitheater at dusk and add distant crickets and breeze."</span></div>
+                     <div class="sm-pair">
+                         <div class="gallery-item" data-tag-top="Before">
+                             <video autoplay="" muted="" loop="" playsinline=""><source src="./videos/motion_scene/01_source.mp4" type="video/mp4"></video>
+                         </div>
+                         <div class="gallery-item" data-tag-top="After">
+                             <video autoplay="" muted="" loop="" playsinline=""><source src="./videos/motion_scene/01_AVANT.mp4" type="video/mp4"></video>
+                         </div>
+                     </div>
+                 </div>
+                 <div class="sm-cell sync-group">
+                     <div class="sm-prompt"><span><b>Prompt:</b> "Replace the windows with a neon-lit cityscape and add car horns."</span></div>
+                     <div class="sm-pair">
+                         <div class="gallery-item" data-tag-top="Before">
+                             <video autoplay="" muted="" loop="" playsinline=""><source src="./videos/motion_scene/02_source.mp4" type="video/mp4"></video>
+                         </div>
+                         <div class="gallery-item" data-tag-top="After">
+                             <video autoplay="" muted="" loop="" playsinline=""><source src="./videos/motion_scene/02_AVANT.mp4" type="video/mp4"></video>
+                         </div>
+                     </div>
+                 </div>
+             </div>
+
+             <h3>Interactive Comparison</h3>
+             <p style="text-align: center; font-size: 0.95rem; color: #888; margin-top: -10px;">Drag the slider to compare the source and edited videos.</p>
+             <div class="sm-grid">
+                 <div class="sm-cell sync-group" data-sync-tolerance="0.08">
+                     <div class="sm-prompt"><span><b>Prompt:</b> "Replace the dried ingredients with glass beads, and make the water sound like it splashes onto glass."</span></div>
+                     <div class="comparison-slider">
+                         <div class="video-container video-before">
+                             <video autoplay="" muted="" loop="" playsinline="" src="./videos/interactive/00_source.mp4"></video>
+                             <div class="slider-tag">Source</div>
+                         </div>
+                         <div class="video-container video-after">
+                             <video autoplay="" muted="" loop="" playsinline="" src="./videos/interactive/00_AVANT.mp4"></video>
+                             <div class="slider-tag">Edited</div>
+                         </div>
+                         <div class="slider-handle"><div class="slider-grabber"></div></div>
+                     </div>
+                     <div class="audio-squares">
+                         <button type="button" class="audio-square" data-media=".video-before video">Source</button>
+                         <button type="button" class="audio-square" data-media=".video-after video">Edited</button>
+                     </div>
+                 </div>
+                 <div class="sm-cell sync-group" data-sync-tolerance="0.08">
+                     <div class="sm-prompt"><span><b>Prompt:</b> "Replace the man with a long-haired woman saying, 'It's been such a journey—challenging, but absolutely worth it.'"</span></div>
+                     <div class="comparison-slider">
+                         <div class="video-container video-before">
+                             <video autoplay="" muted="" loop="" playsinline="" src="./videos/interactive/01_source.mp4"></video>
+                             <div class="slider-tag">Source</div>
+                         </div>
+                         <div class="video-container video-after">
+                             <video autoplay="" muted="" loop="" playsinline="" src="./videos/interactive/01_AVANT.mp4"></video>
+                             <div class="slider-tag">Edited</div>
+                         </div>
+                         <div class="slider-handle"><div class="slider-grabber"></div></div>
+                     </div>
+                     <div class="audio-squares">
+                         <button type="button" class="audio-square" data-media=".video-before video">Source</button>
+                         <button type="button" class="audio-square" data-media=".video-after video">Edited</button>
+                     </div>
+                 </div>
+                 <div class="sm-cell sync-group" data-sync-tolerance="0.08">
+                     <div class="sm-prompt"><span><b>Prompt:</b> "Turn the neighborhood into a misty rainforest and add bird calls and insect chirps."</span></div>
+                     <div class="comparison-slider">
+                         <div class="video-container video-before">
+                             <video autoplay="" muted="" loop="" playsinline="" src="./videos/interactive/02_source.mp4"></video>
+                             <div class="slider-tag">Source</div>
+                         </div>
+                         <div class="video-container video-after">
+                             <video autoplay="" muted="" loop="" playsinline="" src="./videos/interactive/02_AVANT.mp4"></video>
+                             <div class="slider-tag">Edited</div>
+                         </div>
+                         <div class="slider-handle"><div class="slider-grabber"></div></div>
+                     </div>
+                     <div class="audio-squares">
+                         <button type="button" class="audio-square" data-media=".video-before video">Source</button>
+                         <button type="button" class="audio-square" data-media=".video-after video">Edited</button>
+                     </div>
+                 </div>
+             </div>
+
+         
+
+         </section>
+
+        
+
+         <section id="single-modality">
+             <h2>Single Modality Editing</h2>
+
+             <p style="text-align: center;">Video-Only Editing</p>
+             <div class="sm-grid">
+                 <div class="sm-cell sync-group">
+                     <div class="sm-prompt"><span><b>Prompt:</b> "Change the background to a modern office overlooking a city skyline."</span></div>
+                     <div class="sm-pair">
+                         <div class="gallery-item" data-tag-top="Before">
+                             <video autoplay="" muted="" loop="" playsinline=""><source src="./videos/single-modality/video-only/Background_replacement_source.mp4" type="video/mp4"></video>
+                         </div>
+                         <div class="gallery-item" data-tag-top="After">
+                             <video autoplay="" muted="" loop="" playsinline=""><source src="./videos/single-modality/video-only/Background_replacement_AVANT.mp4" type="video/mp4"></video>
+                         </div>
+                     </div>
+                 </div>
+                 <div class="sm-cell sync-group">
+                     <div class="sm-prompt"><span><b>Prompt:</b> "Add neon outlines to the person's suit and hat."</span></div>
+                     <div class="sm-pair">
+                         <div class="gallery-item" data-tag-top="Before">
+                             <video autoplay="" muted="" loop="" playsinline=""><source src="./videos/single-modality/video-only/Appearance_source.mp4" type="video/mp4"></video>
+                         </div>
+                         <div class="gallery-item" data-tag-top="After">
+                             <video autoplay="" muted="" loop="" playsinline=""><source src="./videos/single-modality/video-only/Appearance_AVANT.mp4" type="video/mp4"></video>
+                         </div>
+                     </div>
+                 </div>
+                 <div class="sm-cell sync-group">
+                     <div class="sm-prompt"><span><b>Prompt:</b> "Add a striped beach umbrella and a deck chair on the sand."</span></div>
+                     <div class="sm-pair">
+                         <div class="gallery-item" data-tag-top="Before">
+                             <video autoplay="" muted="" loop="" playsinline=""><source src="./videos/single-modality/video-only/Silent_Object_Addition_source.mp4" type="video/mp4"></video>
+                         </div>
+                         <div class="gallery-item" data-tag-top="After">
+                             <video autoplay="" muted="" loop="" playsinline=""><source src="./videos/single-modality/video-only/Silent_Object_Addition_AVANT.mp4" type="video/mp4"></video>
+                         </div>
+                     </div>
+                 </div>
+                 <div class="sm-cell sync-group">
+                     <div class="sm-prompt"><span><b>Prompt:</b> "Replace the woman in the driver's seat with a cat."</span></div>
+                     <div class="sm-pair">
+                         <div class="gallery-item" data-tag-top="Before">
+                             <video autoplay="" muted="" loop="" playsinline=""><source src="./videos/single-modality/video-only/Silent_Object_Replacement_source.mp4" type="video/mp4"></video>
+                         </div>
+                         <div class="gallery-item" data-tag-top="After">
+                             <video autoplay="" muted="" loop="" playsinline=""><source src="./videos/single-modality/video-only/Silent_Object_Replacement_AVANT.mp4" type="video/mp4"></video>
+                         </div>
+                     </div>
+                 </div>
+                 <div class="sm-cell sync-group">
+                     <div class="sm-prompt"><span><b>Prompt:</b> "Convert the video into 2D anime style."</span></div>
+                     <div class="sm-pair">
+                         <div class="gallery-item" data-tag-top="Before">
+                             <video autoplay="" muted="" loop="" playsinline=""><source src="./videos/single-modality/video-only/style_source.mp4" type="video/mp4"></video>
+                         </div>
+                         <div class="gallery-item" data-tag-top="After">
+                             <video autoplay="" muted="" loop="" playsinline=""><source src="./videos/single-modality/video-only/style_AVANT.mp4" type="video/mp4"></video>
+                         </div>
+                     </div>
+                 </div>
+                 <div class="sm-cell sync-group">
+                     <div class="sm-prompt"><span><b>Prompt:</b> "Remove the man in beige clothes."</span></div>
+                     <div class="sm-pair">
+                         <div class="gallery-item" data-tag-top="Before">
+                             <video autoplay="" muted="" loop="" playsinline=""><source src="./videos/single-modality/video-only/Silent_Object_Removal_source.mp4" type="video/mp4"></video>
+                         </div>
+                         <div class="gallery-item" data-tag-top="After">
+                             <video autoplay="" muted="" loop="" playsinline=""><source src="./videos/single-modality/video-only/Silent_Object_Removal_AVANT.mp4" type="video/mp4"></video>
+                         </div>
+                     </div>
+                 </div>
+             </div>
+
+             <p style="text-align: center;">Audio-Only Editing</p>
+             <div class="sm-grid">
+                 <div class="sm-cell sync-group">
+                     <div class="sm-prompt"><span><b>Prompt:</b> "Add an off-screen police siren passing by outside the window."</span></div>
+                     <div class="gallery-item">
+                         <video autoplay="" muted="" loop="" playsinline=""><source src="./videos/single-modality/audio-only/Off-screen_Sound_Addition_source.mp4" type="video/mp4"></video>
+                     </div>
+                     <audio autoplay="" muted="" loop="" src="./videos/single-modality/audio-only/Off-screen_Sound_Addition_AVANT.mp4"></audio>
+                     <div class="audio-pills">
+                         <button type="button" class="audio-pill" data-media="video">Source</button>
+                         <button type="button" class="audio-pill" data-media="audio">Edited</button>
+                     </div>
+                 </div>
+                 <div class="sm-cell sync-group">
+                     <div class="sm-prompt"><span><b>Prompt:</b> "Change the male voiceover to a little girl's voice."</span></div>
+                     <div class="gallery-item">
+                         <video autoplay="" muted="" loop="" playsinline=""><source src="./videos/single-modality/audio-only/Voice_Conversion_source.mp4" type="video/mp4"></video>
+                     </div>
+                     <audio autoplay="" muted="" loop="" src="./videos/single-modality/audio-only/Voice_Conversion_AVANT.mp4"></audio>
+                     <div class="audio-pills">
+                         <button type="button" class="audio-pill" data-media="video">Source</button>
+                         <button type="button" class="audio-pill" data-media="audio">Edited</button>
+                     </div>
+                 </div>
+                 <div class="sm-cell sync-group">
+                     <div class="sm-prompt"><span><b>Prompt:</b> "Remove all off-screen narration."</span></div>
+                     <div class="gallery-item">
+                         <video autoplay="" muted="" loop="" playsinline=""><source src="./videos/single-modality/audio-only/Off-screen_Sound_Removal_source.mp4" type="video/mp4"></video>
+                     </div>
+                     <audio autoplay="" muted="" loop="" src="./videos/single-modality/audio-only/Off-screen_Sound_Removal_AVANT.mp4"></audio>
+                     <div class="audio-pills">
+                         <button type="button" class="audio-pill" data-media="video">Source</button>
+                         <button type="button" class="audio-pill" data-media="audio">Edited</button>
+                     </div>
+                 </div>
+             </div>
+         </section>
+
+
+
+         <section id="baselines">
+             <h2>Baseline Comparison</h2>
+
+             <div class="baseline-case">
+                 <div class="baseline-prompt">
+                     <b>Prompt:</b> "Replace the man with a woman wearing a dark suit, blue blouse, and red scarf. Have her say, 'This ends now.'"
+                 </div>
+                 <div class="baseline-grid">
+                     <div class="gallery-item" data-tag-top="Source">
+                         <video autoplay="" muted="" loop="" playsinline=""><source src="./videos/baselines/02_man_to_woman_red_scarf/00_source.mp4" type="video/mp4"></video>
+                     </div>
+                     <div class="gallery-item" data-tag-top="InstructAV2AV">
+                         <video autoplay="" muted="" loop="" playsinline=""><source src="./videos/baselines/02_man_to_woman_red_scarf/04_InstructAV2AV.mp4" type="video/mp4"></video>
+                     </div>
+                     <div class="gallery-item" data-tag-top="AVI-Edit">
+                         <video autoplay="" muted="" loop="" playsinline=""><source src="./videos/baselines/02_man_to_woman_red_scarf/03_AVI-Edit.mp4" type="video/mp4"></video>
+                     </div>
+                     <div class="gallery-item" data-tag-top="UniAVC">
+                         <video autoplay="" muted="" loop="" playsinline=""><source src="./videos/baselines/02_man_to_woman_red_scarf/05_UniAVC.mp4" type="video/mp4"></video>
+                     </div>
+                     <div class="gallery-item" data-tag-top="MiniMax H3">
+                         <video autoplay="" muted="" loop="" playsinline=""><source src="./videos/baselines/02_man_to_woman_red_scarf/02_MiniMax-H3.mp4" type="video/mp4"></video>
+                     </div>
+                     <div class="gallery-item" data-tag-top="AVANT (Ours)">
+                         <video autoplay="" muted="" loop="" playsinline=""><source src="./videos/baselines/02_man_to_woman_red_scarf/01_AVANT.mp4" type="video/mp4"></video>
+                     </div>
+                 </div>
+             </div>
+
+             <div class="baseline-case">
+                 <div class="baseline-prompt">
+                     <b>Prompt:</b> "Replace the foil-wrapped potato with a crusty baguette being cut by the knife. Replace the original sounds with the crisp crackle of the crust breaking."
+                 </div>
+                 <div class="baseline-grid">
+                     <div class="gallery-item" data-tag-top="Source">
+                         <video autoplay="" muted="" loop="" playsinline=""><source src="./videos/baselines/01_potato_to_baguette/00_source.mp4" type="video/mp4"></video>
+                     </div>
+                     <div class="gallery-item" data-tag-top="InstructAV2AV">
+                         <video autoplay="" muted="" loop="" playsinline=""><source src="./videos/baselines/01_potato_to_baguette/04_InstructAV2AV.mp4" type="video/mp4"></video>
+                     </div>
+                     <div class="gallery-item" data-tag-top="AVI-Edit">
+                         <video autoplay="" muted="" loop="" playsinline=""><source src="./videos/baselines/01_potato_to_baguette/03_AVI-Edit.mp4" type="video/mp4"></video>
+                     </div>
+                     <div class="gallery-item" data-tag-top="UniAVC">
+                         <video autoplay="" muted="" loop="" playsinline=""><source src="./videos/baselines/01_potato_to_baguette/05_UniAVC.mp4" type="video/mp4"></video>
+                     </div>
+                     <div class="gallery-item" data-tag-top="MiniMax H3">
+                         <video autoplay="" muted="" loop="" playsinline=""><source src="./videos/baselines/01_potato_to_baguette/02_MiniMax-H3.mp4" type="video/mp4"></video>
+                     </div>
+                     <div class="gallery-item" data-tag-top="AVANT (Ours)">
+                         <video autoplay="" muted="" loop="" playsinline=""><source src="./videos/baselines/01_potato_to_baguette/01_AVANT.mp4" type="video/mp4"></video>
+                     </div>
+                 </div>
+             </div>
+
+             <div class="baseline-case">
+                 <div class="baseline-prompt">
+                     <b>Prompt:</b> "Have her stop turning the cube halfway through and set it down on the bench."
+                 </div>
+                 <div class="baseline-grid">
+                     <div class="gallery-item" data-tag-top="Source">
+                         <video autoplay="" muted="" loop="" playsinline=""><source src="./videos/baselines/03_cube_set_down/00_source.mp4" type="video/mp4"></video>
+                     </div>
+                     <div class="gallery-item" data-tag-top="InstructAV2AV">
+                         <video autoplay="" muted="" loop="" playsinline=""><source src="./videos/baselines/03_cube_set_down/04_InstructAV2AV.mp4" type="video/mp4"></video>
+                     </div>
+                     <div class="gallery-item" data-tag-top="AVI-Edit">
+                         <video autoplay="" muted="" loop="" playsinline=""><source src="./videos/baselines/03_cube_set_down/03_AVI-Edit.mp4" type="video/mp4"></video>
+                     </div>
+                     <div class="gallery-item" data-tag-top="UniAVC">
+                         <video autoplay="" muted="" loop="" playsinline=""><source src="./videos/baselines/03_cube_set_down/05_UniAVC.mp4" type="video/mp4"></video>
+                     </div>
+                     <div class="gallery-item" data-tag-top="MiniMax H3">
+                         <video autoplay="" muted="" loop="" playsinline=""><source src="./videos/baselines/03_cube_set_down/02_MiniMax-H3.mp4" type="video/mp4"></video>
+                     </div>
+                     <div class="gallery-item" data-tag-top="AVANT (Ours)">
+                         <video autoplay="" muted="" loop="" playsinline=""><source src="./videos/baselines/03_cube_set_down/01_AVANT.mp4" type="video/mp4"></video>
+                     </div>
+                 </div>
+             </div>
+         </section>
+
+
+
+         <section id="method">
+             <h2>Methodology</h2>
+             <p>
+                 We propose <strong>AVANT</strong> (<u><b>A</b></u>gentic <u><b>V</b></u>ideo-<u><b>A</b></u>udio Editing with Atte<u><b>N</b></u>tion Con<u><b>T</b></u>rol), a training-free framework that couples agentic orchestration with attention control for versatile audio-video editing. Our main contributions are summarized as follows:
+             </p>
+             <p>
+                 <strong>(1) Training-free Agentic Framework:</strong> To the best of our knowledge, AVANT is the first fully training-free agentic framework for joint audio-video editing, unifying heterogeneous audio, video, and joint editing tasks within a single system through multimodal understanding, adaptive planning, and tool orchestration.
+             </p>
+             <p>
+                 <strong>(2) Task-adaptive Attention Control:</strong> We develop an attention control mechanism that selectively modulates self-attention within a task-dependent window of denoising steps, operating on the representations of pretrained audiovisual models at inference time.
+             </p>
+             <p>
+                 <strong>(3) AVANT-Bench:</strong> We build AVANT-Bench, a benchmark spanning a range of editing tasks across both modalities, with a multi-dimensional evaluation protocol of 8 metrics combining conventional measures with MLLM-based judgment.
+             </p>
+             <p>
+                 <strong>(4) State-of-the-art Performance:</strong> Experiments on AVANT-Bench and existing benchmarks show that AVANT consistently outperforms prior methods in both joint audio-video and video-only editing.
+             </p>
+             <div style="text-align:center; margin: 40px 0;">
+                  <img src="./pipeline.png" alt="AVANT pipeline overview" style="max-width:100%; border-radius: 8px;">
+             </div>
+         </section>
+
+
+  
+        <section id="citation">
+             <h2>Citation</h2>
+             <p>If you find our work useful for your research, please consider citing our paper:</p>
+             <pre>@article{zhang2026avant,
+  title={AVANT: Agentic Audio-Video Editing with Attention Control},
+  author={Zhang, Wen and Xu, Jiacong and Ye, Dingqiang and Patel, Vishal M},
+  journal={arXiv preprint arXiv:},
+  year={2026}
+}
+             </pre>
+         </section>
+
+         <h4>This template is modified based on <a href="http://editverse.s3-website-us-east-1.amazonaws.com/">EditVerse.</a></h4>
+
+     </main>
+ </div>
+
+ <script>
+ // --- Interactive Comparison: drag the divider to wipe between source (left) and edited (right) ---
+ document.querySelectorAll('.comparison-slider').forEach(slider => {
+  const handle = slider.querySelector('.slider-handle');
+  const after = slider.querySelector('.video-after');
+
+  const setPosition = pct => {
+    handle.style.left = pct + '%';
+    after.style.clipPath = `polygon(${pct}% 0, 100% 0, 100% 100%, ${pct}% 100%)`;
+  };
+  const moveTo = clientX => {
+    const rect = slider.getBoundingClientRect();
+    setPosition(Math.max(0, Math.min(100, (clientX - rect.left) / rect.width * 100)));
+  };
+
+  setPosition(50);
+  let dragging = false;
+  slider.addEventListener('pointerdown', e => {
+    dragging = true;
+    try { slider.setPointerCapture(e.pointerId); } catch (err) {}  // keep tracking outside the slider
+    moveTo(e.clientX);
+    e.preventDefault();
+  });
+  slider.addEventListener('pointermove', e => {
+    if (dragging) moveTo(e.clientX);
+  });
+  ['pointerup', 'pointercancel', 'lostpointercapture'].forEach(type => {
+    slider.addEventListener(type, () => { dragging = false; });
+  });
+ });
+
+ // --- Audio toggles for Interactive Comparison, Baseline Comparison and Single Modality Editing ---
+ // Only one clip on the page plays sound at a time.
+ const audioIconOff = '<svg class="icon-off" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon><line x1="23" y1="9" x2="17" y2="15"></line><line x1="17" y1="9" x2="23" y2="15"></line></svg>';
+ const audioIconOn = '<svg class="icon-on" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon><path d="M19.07 4.93a10 10 0 0 1 0 14.14M15.54 8.46a5 5 0 0 1 0 7.07"></path></svg>';
+ const audioToggles = [];
+
+ const registerAudioToggle = (btn, media) => {
+  btn.setAttribute('aria-pressed', 'false');
+  audioToggles.push({ btn, media });
+
+  btn.addEventListener('click', () => {
+    const turnOn = media.muted;
+    audioToggles.forEach(t => {
+      t.media.muted = true;
+      t.btn.classList.remove('on');
+      t.btn.setAttribute('aria-pressed', 'false');
+    });
+    if (turnOn) {
+      media.muted = false;
+      btn.classList.add('on');
+      btn.setAttribute('aria-pressed', 'true');
+    }
+  });
+ };
+
+ // Round speaker button overlaid on each clip
+ document.querySelectorAll('.baseline-grid .gallery-item, .sm-pair .gallery-item').forEach(item => {
+  const btn = document.createElement('button');
+  btn.className = 'audio-toggle';
+  btn.type = 'button';
+  btn.setAttribute('aria-label', 'Sound');
+  btn.innerHTML = audioIconOff + audioIconOn;
+  item.appendChild(btn);
+  registerAudioToggle(btn, item.querySelector('video'));
+ });
+
+ // Labeled Source / Edited buttons under audio-only clips and interactive sliders
+ document.querySelectorAll('.audio-pill, .audio-square').forEach(btn => {
+  btn.insertAdjacentHTML('afterbegin', audioIconOff + audioIconOn);
+  registerAudioToggle(btn, btn.closest('.sm-cell').querySelector(btn.dataset.media));
+ });
+
+ // --- Keep each comparison group start-aligned ---
+ // Clips differ in length. The longest clip drives the loop; shorter clips hold their
+ // last frame until the whole group restarts together, and drift is corrected on the fly.
+ document.querySelectorAll('.baseline-grid, .sync-group').forEach(grid => {
+  const videos = [...grid.querySelectorAll('video, audio')];
+  const tolerance = parseFloat(grid.dataset.syncTolerance) || 0.15;
+  const getMaster = () => videos.reduce((a, b) => ((b.duration || 0) > (a.duration || 0) ? b : a));
+
+  const restartAll = () => {
+    videos.forEach(v => {
+      v.currentTime = 0;
+      v.play().catch(() => {});
+    });
+  };
+
+  const syncToMaster = () => {
+    const master = getMaster();
+    const t = master.currentTime;
+    videos.forEach(v => {
+      if (v === master || t >= v.duration - 0.05) return;
+      if (Math.abs(v.currentTime - t) > tolerance) v.currentTime = t;
+      if (v.paused && !master.paused) v.play().catch(() => {});
+    });
+  };
+
+  videos.forEach(v => {
+    v.loop = false;
+    v.addEventListener('ended', () => { if (v === getMaster()) restartAll(); });
+    v.addEventListener('timeupdate', () => { if (v === getMaster()) syncToMaster(); });
+  });
+ });
+ </script>
+ 
+ </body><grammarly-desktop-integration data-grammarly-shadow-root="true"><template shadowrootmode="open"><style>
+      div.grammarly-desktop-integration {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        padding: 0;
+        margin: -1px;
+        overflow: hidden;
+        clip: rect(0, 0, 0, 0);
+        white-space: nowrap;
+        border: 0;
+        -moz-user-select: none;
+        -webkit-user-select: none;
+        -ms-user-select:none;
+        user-select:none;
+      }
+
+      div.grammarly-desktop-integration:before {
+        content: attr(data-content);
+      }
+    </style><div aria-label="grammarly-integration" role="group" tabindex="-1" class="grammarly-desktop-integration" data-content="{&quot;mode&quot;:&quot;full&quot;,&quot;isActive&quot;:true,&quot;isUserDisabled&quot;:false}"></div></template></grammarly-desktop-integration></html>

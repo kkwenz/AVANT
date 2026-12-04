@@ -1,0 +1,1 @@
+Instead of running, have the character walk slowly and deliberately across the platform; replace the fast, rhythmic running footsteps with slower, heavier walking steps.
