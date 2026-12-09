@@ -127,7 +127,13 @@
          /* --- CSS RULE FOR CUSTOM ICONS --- */
          .links a img {
              height: 1.6em; /* MODIFIED: Increased icon size */
-             margin-right: 8px; 
+             margin-right: 8px;
+         }
+
+         /* hf.png has wide transparent padding; enlarge it to match the other icons */
+         .links a img.hf-icon {
+             height: 2em;
+             margin: -0.2em calc(8px - 0.2em) -0.2em -0.2em;
          }
 
          section {
@@ -888,6 +894,7 @@
          <div class="links">
              <a href="https://arxiv.org/abs/2612.08199"><img src="./avant_files/arxiv-logomark-small@2x.png" alt="Paper Icon">Paper</a>
              <a href="https://github.com/kkwenz/AVANT/"><img src="./avant_files/github-mark-white.png" alt="Code Icon">Code</a>
+             <a href="https://huggingface.co/datasets/Kkkelsey/AVANT_Bench"><img class="hf-icon" src="./avant_files/hf.png" alt="Dataset Icon">Dataset</a>
          </div>
      </header>
 
