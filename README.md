@@ -55,7 +55,7 @@
 - [Contact](#contact)
 - [License](#license)
 - [Citation](#citation)
-- [Acknowledgements](#handshake-acknowledgements)
+- [Acknowledgements](#acknowledgements)
 
 
 ## Contact
@@ -85,11 +85,11 @@ If you find this work helpful for your research, please kindly consider citing o
 ```
 
 
-## :handshake: Acknowledgements
+## Acknowledgements
 
-Most source clips in AVANT-Bench are drawn from the following datasets. We thank the authors for making them publicly available:
+Most source clips in AVANT-Bench are selected from the following datasets. For some of the selected clips, we rewrote or adapted the original editing instructions to fit the AVANT-Bench task taxonomy. We thank the authors for making these datasets publicly available:
 - JAVEditBench from [JAVEdit: Joint Audio-Visual Instruction-Guided Video Editing with Agentic Data Curation](https://arxiv.org/abs/2606.03168) ([dataset](https://huggingface.co/datasets/Coraxor/JAVEdit-100k))
 - [AVE-Compass: Towards Holistic Evaluation for Audio-Video Editing Abilities](https://arxiv.org/abs/2607.24821) ([dataset](https://huggingface.co/datasets/NJU-LINK/AVE-Compass-v2))
 - InsAVE-80K from [InstructAV2AV: Instruction-Guided Audio-Video Joint Editing](https://arxiv.org/abs/2605.18467) ([dataset](https://huggingface.co/datasets/suimu/InsAVE-80K))
 
-We also thank [MiniMax](https://www.minimax.io) for open-sourcing [MiniMax H3](https://huggingface.co/MiniMaxAI/MiniMax-H3), which serves as the audio-video generation backbone of AVANT and was used to generate the remaining AVANT-Bench clips. :heart:
+We also thank [MiniMax](https://www.minimax.io) for open-sourcing [MiniMax H3](https://huggingface.co/MiniMaxAI/MiniMax-H3), which serves as the audio-video generation backbone of AVANT and was used to generate the remaining AVANT-Bench clips.
